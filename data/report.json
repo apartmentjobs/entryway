@@ -46,7 +46,7 @@
    "jobs": 286,
    "all_jobs_seen": 286,
    "nc_jobs": 9,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Bainbridge",
@@ -54,7 +54,7 @@
    "jobs": 30,
    "all_jobs_seen": 30,
    "nc_jobs": 1,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Banner Property Management",
@@ -67,32 +67,32 @@
   {
    "employer": "Bell Partners",
    "status": "ok",
-   "jobs": 18,
-   "all_jobs_seen": 20,
-   "nc_jobs": 1,
-   "seconds": 245
+   "jobs": 35,
+   "all_jobs_seen": 36,
+   "nc_jobs": 30,
+   "seconds": 250
   },
   {
    "employer": "BGSF",
    "status": "ok",
-   "jobs": 227,
-   "all_jobs_seen": 236,
+   "jobs": 228,
+   "all_jobs_seen": 237,
    "nc_jobs": 11,
    "seconds": 4
   },
   {
    "employer": "BH Management",
    "status": "ok",
-   "jobs": 10,
-   "all_jobs_seen": 10,
-   "nc_jobs": 8,
-   "seconds": 485
+   "jobs": 76,
+   "all_jobs_seen": 84,
+   "nc_jobs": 6,
+   "seconds": 497
   },
   {
    "employer": "Birge & Held",
    "status": "ok",
-   "jobs": 42,
-   "all_jobs_seen": 42,
+   "jobs": 43,
+   "all_jobs_seen": 43,
    "nc_jobs": 0,
    "seconds": 1
   },
@@ -126,7 +126,7 @@
    "jobs": 87,
    "all_jobs_seen": 87,
    "nc_jobs": 1,
-   "seconds": 8
+   "seconds": 7
   },
   {
    "employer": "Camden",
@@ -134,7 +134,7 @@
    "jobs": 59,
    "all_jobs_seen": 59,
    "nc_jobs": 8,
-   "seconds": 1
+   "seconds": 2
   },
   {
    "employer": "Cardinal Group",
@@ -174,7 +174,7 @@
    "jobs": 12,
    "all_jobs_seen": 12,
    "nc_jobs": 1,
-   "seconds": 6
+   "seconds": 5
   },
   {
    "employer": "Comstock",
@@ -214,7 +214,7 @@
    "jobs": 83,
    "all_jobs_seen": 83,
    "nc_jobs": 6,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Crescent Communities",
@@ -235,10 +235,10 @@
   {
    "employer": "CWS Apartments",
    "status": "ok",
-   "jobs": 48,
-   "all_jobs_seen": 48,
-   "nc_jobs": 3,
-   "seconds": 385
+   "jobs": 0,
+   "all_jobs_seen": 0,
+   "nc_jobs": 0,
+   "seconds": 287
   },
   {
    "employer": "Dasmin REsidential",
@@ -291,16 +291,16 @@
   {
    "employer": "Equity Residential",
    "status": "ok",
-   "jobs": 34,
-   "all_jobs_seen": 35,
-   "nc_jobs": 24,
-   "seconds": 518
+   "jobs": 111,
+   "all_jobs_seen": 113,
+   "nc_jobs": 25,
+   "seconds": 98
   },
   {
    "employer": "Fogelman Properties",
    "status": "ok",
-   "jobs": 51,
-   "all_jobs_seen": 51,
+   "jobs": 50,
+   "all_jobs_seen": 50,
    "nc_jobs": 0,
    "seconds": 3
   },
@@ -315,10 +315,10 @@
   {
    "employer": "Gables Residential",
    "status": "ok",
-   "jobs": 19,
-   "all_jobs_seen": 20,
-   "nc_jobs": 2,
-   "seconds": 472
+   "jobs": 5,
+   "all_jobs_seen": 5,
+   "nc_jobs": 5,
+   "seconds": 63
   },
   {
    "employer": "Gallery Residential",
@@ -342,7 +342,7 @@
    "jobs": 1294,
    "all_jobs_seen": 1500,
    "nc_jobs": 80,
-   "seconds": 24
+   "seconds": 23
   },
   {
    "employer": "Griffis Residential",
@@ -358,7 +358,7 @@
    "jobs": 13,
    "all_jobs_seen": 14,
    "nc_jobs": 13,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Harbor Group Management",
@@ -382,15 +382,15 @@
    "jobs": 13,
    "all_jobs_seen": 13,
    "nc_jobs": 5,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Highmark Residential",
-   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-highmarkres.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 184 jobs from last time)",
+   "status": "error: HTTPSConnectionPool(host='careers-highmarkres.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (Caused by NameResolutionError(\"HTT (kept 184 jobs from last time)",
    "jobs": 184,
    "all_jobs_seen": 0,
    "nc_jobs": 29,
-   "seconds": 10
+   "seconds": 0
   },
   {
    "employer": "IMT Residential",
@@ -414,23 +414,23 @@
    "jobs": 0,
    "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 467
+   "seconds": 332
   },
   {
    "employer": "Kettler",
-   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-kettler.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 81 jobs from last time)",
+   "status": "error: HTTPSConnectionPool(host='careers-kettler.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCo (kept 81 jobs from last time)",
    "jobs": 81,
    "all_jobs_seen": 0,
    "nc_jobs": 3,
-   "seconds": 10
+   "seconds": 0
   },
   {
    "employer": "Lifestyle Communities",
    "status": "ok",
-   "jobs": 19,
-   "all_jobs_seen": 20,
-   "nc_jobs": 4,
-   "seconds": 260
+   "jobs": 31,
+   "all_jobs_seen": 33,
+   "nc_jobs": 6,
+   "seconds": 36
   },
   {
    "employer": "Lion Real Estate Group",
@@ -446,7 +446,7 @@
    "jobs": 30,
    "all_jobs_seen": 30,
    "nc_jobs": 28,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "MAA",
@@ -454,7 +454,7 @@
    "jobs": 0,
    "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 243
+   "seconds": 65
   },
   {
    "employer": "MAXX Properties",
@@ -494,7 +494,7 @@
    "jobs": 88,
    "all_jobs_seen": 88,
    "nc_jobs": 4,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Monument Real Estate Services",
@@ -510,7 +510,7 @@
    "jobs": 149,
    "all_jobs_seen": 149,
    "nc_jobs": 13,
-   "seconds": 7
+   "seconds": 8
   },
   {
    "employer": "NHE",
@@ -518,15 +518,15 @@
    "jobs": 33,
    "all_jobs_seen": 33,
    "nc_jobs": 7,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "NRP Group",
    "status": "ok",
-   "jobs": 92,
-   "all_jobs_seen": 103,
+   "jobs": 46,
+   "all_jobs_seen": 50,
    "nc_jobs": 14,
-   "seconds": 171
+   "seconds": 70
   },
   {
    "employer": "Olympus Property Group",
@@ -555,9 +555,9 @@
   {
    "employer": "Pegasus Residential",
    "status": "ok",
-   "jobs": 101,
-   "all_jobs_seen": 101,
-   "nc_jobs": 17,
+   "jobs": 102,
+   "all_jobs_seen": 102,
+   "nc_jobs": 18,
    "seconds": 1
   },
   {
@@ -587,10 +587,10 @@
   {
    "employer": "RangeWater Real Estate",
    "status": "ok",
-   "jobs": 31,
-   "all_jobs_seen": 31,
-   "nc_jobs": 24,
-   "seconds": 261
+   "jobs": 160,
+   "all_jobs_seen": 160,
+   "nc_jobs": 28,
+   "seconds": 315
   },
   {
    "employer": "Rasa Floors",
@@ -610,19 +610,19 @@
   },
   {
    "employer": "RMR",
-   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-rmrgroup.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 26 jobs from last time)",
+   "status": "error: HTTPSConnectionPool(host='careers-rmrgroup.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (Caused by NameResolutionError(\"HTTPSC (kept 26 jobs from last time)",
    "jobs": 26,
    "all_jobs_seen": 0,
    "nc_jobs": 1,
-   "seconds": 10
+   "seconds": 0
   },
   {
    "employer": "RPM Living",
-   "status": "error: 504 Server Error: Gateway Time-out for url: https://careershub-rpmliving.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 513 jobs from last time)",
+   "status": "error: HTTPSConnectionPool(host='careershub-rpmliving.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (Caused by NameResolutionError(\"HT (kept 513 jobs from last time)",
    "jobs": 513,
    "all_jobs_seen": 0,
    "nc_jobs": 22,
-   "seconds": 10
+   "seconds": 0
   },
   {
    "employer": "RR Living",
@@ -643,18 +643,18 @@
   {
    "employer": "Sherwin-Williams",
    "status": "ok",
-   "jobs": 2742,
-   "all_jobs_seen": 3064,
-   "nc_jobs": 113,
-   "seconds": 43
+   "jobs": 2749,
+   "all_jobs_seen": 3070,
+   "nc_jobs": 114,
+   "seconds": 40
   },
   {
    "employer": "Simpson Housing (Simpson Property Group)",
-   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-simpsonhousing.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 13 jobs from last time)",
+   "status": "error: HTTPSConnectionPool(host='careers-simpsonhousing.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (Caused by NameResolutionError(\" (kept 13 jobs from last time)",
    "jobs": 13,
    "all_jobs_seen": 0,
    "nc_jobs": 1,
-   "seconds": 10
+   "seconds": 0
   },
   {
    "employer": "Southern Outdoor Restoration",
@@ -674,11 +674,11 @@
   },
   {
    "employer": "The Michaels Organization",
-   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-tmo.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 212 jobs from last time)",
+   "status": "error: HTTPSConnectionPool(host='careers-tmo.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConnec (kept 212 jobs from last time)",
    "jobs": 212,
    "all_jobs_seen": 0,
    "nc_jobs": 1,
-   "seconds": 10
+   "seconds": 0
   },
   {
    "employer": "TRG Management Company",
@@ -742,7 +742,7 @@
    "jobs": 81,
    "all_jobs_seen": 81,
    "nc_jobs": 2,
-   "seconds": 6
+   "seconds": 5
   },
   {
    "employer": "Weinstein Properties",
@@ -758,7 +758,7 @@
    "jobs": 355,
    "all_jobs_seen": 389,
    "nc_jobs": 27,
-   "seconds": 15
+   "seconds": 16
   },
   {
    "employer": "Willow Bridge",
@@ -782,15 +782,15 @@
    "jobs": 87,
    "all_jobs_seen": 87,
    "nc_jobs": 3,
-   "seconds": 7
+   "seconds": 6
   },
   {
    "employer": "ZRS Management",
    "status": "ok",
-   "jobs": 81,
-   "all_jobs_seen": 83,
-   "nc_jobs": 2,
-   "seconds": 165
+   "jobs": 0,
+   "all_jobs_seen": 0,
+   "nc_jobs": 0,
+   "seconds": 466
   },
   {
    "employer": "CSC ServiceWorks",
@@ -798,15 +798,15 @@
    "jobs": 53,
    "all_jobs_seen": 0,
    "nc_jobs": 4,
-   "seconds": 91
+   "seconds": 90
   },
   {
    "employer": "WASH Multifamily Laundry",
    "status": "ok",
-   "jobs": 34,
-   "all_jobs_seen": 42,
+   "jobs": 0,
+   "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 279
+   "seconds": 466
   },
   {
    "employer": "SmartRent",
@@ -822,7 +822,7 @@
    "jobs": 432,
    "all_jobs_seen": 451,
    "nc_jobs": 11,
-   "seconds": 5
+   "seconds": 4
   },
   {
    "employer": "Lessen",
@@ -838,7 +838,7 @@
    "jobs": 346,
    "all_jobs_seen": 416,
    "nc_jobs": 9,
-   "seconds": 6
+   "seconds": 5
   },
   {
    "employer": "Invitation Homes",
@@ -851,18 +851,18 @@
   {
    "employer": "Tricon Residential",
    "status": "ok",
-   "jobs": 17,
-   "all_jobs_seen": 22,
+   "jobs": 0,
+   "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 462
+   "seconds": 472
   },
   {
    "employer": "Main Street Renewal (Amherst)",
    "status": "ok",
-   "jobs": 19,
-   "all_jobs_seen": 22,
-   "nc_jobs": 4,
-   "seconds": 201
+   "jobs": 0,
+   "all_jobs_seen": 0,
+   "nc_jobs": 0,
+   "seconds": 466
   },
   {
    "employer": "Rollins (Orkin)",
@@ -890,11 +890,11 @@
   },
   {
    "employer": "Lennox",
-   "status": "error: 504 Server Error: Gateway Time-out for url: https://globalcareers-lennox.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 390 jobs from last time)",
+   "status": "error: HTTPSConnectionPool(host='globalcareers-lennox.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (Caused by NameResolutionError(\"HT (kept 390 jobs from last time)",
    "jobs": 390,
    "all_jobs_seen": 0,
    "nc_jobs": 4,
-   "seconds": 10
+   "seconds": 0
   },
   {
    "employer": "Trane Technologies",
@@ -902,39 +902,39 @@
    "jobs": 1249,
    "all_jobs_seen": 1437,
    "nc_jobs": 45,
-   "seconds": 10
+   "seconds": 9
   },
   {
    "employer": "ARS Rescue Rooter",
-   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-ars.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 355 jobs from last time)",
+   "status": "error: HTTPSConnectionPool(host='careers-ars.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConnec (kept 355 jobs from last time)",
    "jobs": 355,
    "all_jobs_seen": 0,
    "nc_jobs": 100,
-   "seconds": 10
+   "seconds": 0
   },
   {
    "employer": "Roto-Rooter",
-   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-rrsc.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 326 jobs from last time)",
+   "status": "error: HTTPSConnectionPool(host='careers-rrsc.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConne (kept 326 jobs from last time)",
    "jobs": 326,
    "all_jobs_seen": 0,
    "nc_jobs": 5,
-   "seconds": 10
+   "seconds": 0
   },
   {
    "employer": "TruGreen",
    "status": "ok",
-   "jobs": 615,
-   "all_jobs_seen": 627,
-   "nc_jobs": 26,
-   "seconds": 77
+   "jobs": 206,
+   "all_jobs_seen": 210,
+   "nc_jobs": 7,
+   "seconds": 27
   },
   {
    "employer": "Kellermeyer Bergensons Services (KBS)",
    "status": "ok",
-   "jobs": 1056,
-   "all_jobs_seen": 1061,
-   "nc_jobs": 19,
-   "seconds": 131
+   "jobs": 219,
+   "all_jobs_seen": 220,
+   "nc_jobs": 4,
+   "seconds": 28
   },
   {
    "employer": "Pritchard Industries",
@@ -954,11 +954,11 @@
   },
   {
    "employer": "EMCOR Group",
-   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-emcorgroup.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 1499 jobs from last time)",
+   "status": "error: HTTPSConnectionPool(host='careers-emcorgroup.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (Caused by NameResolutionError(\"HTTP (kept 1499 jobs from last time)",
    "jobs": 1499,
    "all_jobs_seen": 0,
    "nc_jobs": 168,
-   "seconds": 10
+   "seconds": 0
   },
   {
    "employer": "Republic Services",
@@ -966,15 +966,15 @@
    "jobs": 1426,
    "all_jobs_seen": 1521,
    "nc_jobs": 51,
-   "seconds": 19
+   "seconds": 17
   },
   {
    "employer": "Waste Management",
    "status": "ok",
    "jobs": 1201,
-   "all_jobs_seen": 1248,
+   "all_jobs_seen": 1247,
    "nc_jobs": 45,
-   "seconds": 14
+   "seconds": 11
   },
   {
    "employer": "Waste Connections",
@@ -982,7 +982,7 @@
    "jobs": 612,
    "all_jobs_seen": 637,
    "nc_jobs": 6,
-   "seconds": 9
+   "seconds": 8
   },
   {
    "employer": "Sunbelt Rentals",
@@ -990,7 +990,7 @@
    "jobs": 779,
    "all_jobs_seen": 800,
    "nc_jobs": 49,
-   "seconds": 125
+   "seconds": 124
   },
   {
    "employer": "CubeSmart",
@@ -1006,7 +1006,7 @@
    "jobs": 719,
    "all_jobs_seen": 1192,
    "nc_jobs": 1,
-   "seconds": 14
+   "seconds": 15
   },
   {
    "employer": "Marriott",
@@ -1014,15 +1014,15 @@
    "jobs": 844,
    "all_jobs_seen": 1338,
    "nc_jobs": 12,
-   "seconds": 32
+   "seconds": 16
   },
   {
    "employer": "Brookdale Senior Living",
    "status": "ok",
-   "jobs": 863,
-   "all_jobs_seen": 2144,
+   "jobs": 864,
+   "all_jobs_seen": 2146,
    "nc_jobs": 89,
-   "seconds": 23
+   "seconds": 25
   },
   {
    "employer": "Sunrise Senior Living",
@@ -1034,11 +1034,11 @@
   },
   {
    "employer": "Allied Universal",
-   "status": "error: 504 Server Error: Gateway Time-out for url: https://securitycareers-aus.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 2963 jobs from last time)",
+   "status": "error: HTTPSConnectionPool(host='securitycareers-aus.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (Caused by NameResolutionError(\"HTT (kept 2963 jobs from last time)",
    "jobs": 2963,
    "all_jobs_seen": 0,
    "nc_jobs": 135,
-   "seconds": 10
+   "seconds": 0
   },
   {
    "employer": "Kastle Systems",
@@ -1050,11 +1050,11 @@
   },
   {
    "employer": "RealPage",
-   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-realpagepms.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 20 jobs from last time)",
+   "status": "error: HTTPSConnectionPool(host='careers-realpagepms.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (Caused by NameResolutionError(\"HTT (kept 20 jobs from last time)",
    "jobs": 20,
    "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 10
+   "seconds": 0
   },
   {
    "employer": "Public Storage",
@@ -1062,23 +1062,23 @@
    "jobs": 466,
    "all_jobs_seen": 494,
    "nc_jobs": 10,
-   "seconds": 4
+   "seconds": 5
   },
   {
    "employer": "Securitas",
    "status": "ok",
-   "jobs": 2108,
-   "all_jobs_seen": 2231,
+   "jobs": 2107,
+   "all_jobs_seen": 2230,
    "nc_jobs": 50,
-   "seconds": 15
+   "seconds": 16
   },
   {
    "employer": "Lowe's",
    "status": "ok",
-   "jobs": 3590,
-   "all_jobs_seen": 3719,
-   "nc_jobs": 242,
-   "seconds": 44
+   "jobs": 3568,
+   "all_jobs_seen": 3697,
+   "nc_jobs": 241,
+   "seconds": 42
   },
   {
    "employer": "Sonida Senior Living",
@@ -1118,7 +1118,15 @@
    "jobs": 0
   }
  ],
- "placed_by_guess": [],
+ "placed_by_guess": [
+  {
+   "employer": "Equity Residential",
+   "title": "RV Positions Carolina Shores",
+   "location": "Carolina Shores RV",
+   "placed_in": "Carolina Shores",
+   "how": "city name inside location"
+  }
+ ],
  "no_state_not_placed": [
   {
    "employer": "Arlington Properties",
@@ -1187,10 +1195,52 @@
    "url": "https://bellpartnersinc.wd5.myworkdayjobs.com/Careers/job/Raleigh-NC/HR-Operations-Specialist_R17147"
   },
   {
-   "employer": "Bell Partners",
+   "employer": "BH Management",
+   "title": "Service Manager",
+   "location": "2 Locations",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Cornelius-NC/Service-Manager_JR117684"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Underwriter - Multifamily Housing",
+   "location": "5 Locations",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Des-Moines-Iowa---BH/Underwriter---Multifamily-Housing_JR117290"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Service Manager - BTR",
+   "location": "Gilberts. IL",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Gilberts-IL/Service-Manager_JR117682"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Resident Services Specialist",
+   "location": "2 Locations",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Bloomingdale-IL/Resident-Services-Specialist_JR117787"
+  },
+  {
+   "employer": "BH Management",
    "title": "Leasing Consultant",
-   "location": "Corte Madera",
-   "url": "https://bellpartnersinc.wd5.myworkdayjobs.com/Careers/job/Corte-Madera/Leasing-Consultant_R17143"
+   "location": "2 Locations",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Pembroke-Pines-FL/Leasing-Consultant_JR117580"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Community Manager - BTR",
+   "location": "Gilberts. IL",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Gilberts-IL/Community-Manager---BTR_JR117680"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Regional Accounting Supervisor",
+   "location": "Remote - Open",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Remote---Open/Regional-Accounting-Supervisor_JR117483"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Service Manager III",
+   "location": "2 Locations",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Fort-Worth-TX/Service-Manager-III_JR117622"
   },
   {
    "employer": "Comstock",
@@ -1236,15 +1286,15 @@
   },
   {
    "employer": "Equity Residential",
-   "title": "RV Positions Carolina Shores",
-   "location": "2 Locations",
-   "url": "https://equitylifestyleproperties.wd5.myworkdayjobs.com/ELS/job/Myrtle-Beach-SC/RV-Positions-Carolina-Shores_R243723"
+   "title": "Front Desk Clerk",
+   "location": "St. Pete Marina",
+   "url": "https://equitylifestyleproperties.wd5.myworkdayjobs.com/ELS/job/St-Pete-Marina/Front-Desk-Clerk_R263808"
   },
   {
-   "employer": "Gables Residential",
-   "title": "Leasing Professional",
-   "location": "2 Locations",
-   "url": "https://gables.wd5.myworkdayjobs.com/Gables_Careers/job/Westbrooke-Place----Washington-DC/Sales-Professional_2026-12006"
+   "employer": "Equity Residential",
+   "title": "Marina Forklift Driver",
+   "location": "Jupiter Marina",
+   "url": "https://equitylifestyleproperties.wd5.myworkdayjobs.com/ELS/job/Jupiter-Marina/Marina-Forklift-Driver_R263811"
   },
   {
    "employer": "Greystar Real Estate Partners",
@@ -2508,6 +2558,12 @@
   },
   {
    "employer": "Lifestyle Communities",
+   "title": "Architectural Project Manager",
+   "location": "3 Locations",
+   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/Nashville-TN/Architectural-Project-Manager_R-100898"
+  },
+  {
+   "employer": "Lifestyle Communities",
    "title": "Concierge",
    "location": "2 Locations",
    "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/Columbus-OH/Concierge_R-101070"
@@ -2535,48 +2591,6 @@
    "title": "Community Manager",
    "location": "2 Locations",
    "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Evansville-IN/Community-Manager---Affordable---Evansville--IN_R3951"
-  },
-  {
-   "employer": "NRP Group",
-   "title": "Operations Project Manager",
-   "location": "2 Locations",
-   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Cleveland-OH/Operations-Project-Manager_R4071"
-  },
-  {
-   "employer": "NRP Group",
-   "title": "Project Manager - Multifamily Construction",
-   "location": "2 Locations",
-   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Bethesda-MD/Project-Manager---Multifamily-Construction_R4209-1"
-  },
-  {
-   "employer": "NRP Group",
-   "title": "Assistant Project Manager - Multifamily Construction",
-   "location": "2 Locations",
-   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Bethesda-MD/Assistant-Project-Manager---Multifamily-Construction_R4210"
-  },
-  {
-   "employer": "NRP Group",
-   "title": "Executive VP, Business Development - 3rd Party Construction",
-   "location": "5 Locations",
-   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/San-Antonio-TX/Executive-VP--Business-Development---3rd-Party-Construction_R4200-1"
-  },
-  {
-   "employer": "NRP Group",
-   "title": "Project Manager - Construction (Multifamily) Sarasota/Fort Myers - Tampa Office",
-   "location": "3 Locations",
-   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Sarasota-FL/Project-Manager---Construction--Multifamily--Sarasota-Fort-Myers---Tampa-Office_R4184"
-  },
-  {
-   "employer": "NRP Group",
-   "title": "Regional Property Manager - LIHTC",
-   "location": "3 Locations",
-   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Tampa-FL/Regional-Property-Manager---LIHTC_R4175"
-  },
-  {
-   "employer": "NRP Group",
-   "title": "Field Superintendent - Construction (Multifamily)",
-   "location": "2 Locations",
-   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Melbourne-FL/Field-Superintendent---Construction--Multifamily-_R4156"
   },
   {
    "employer": "RADCO",
@@ -2843,48 +2857,6 @@
    "url": "https://relatedgroup.wd503.myworkdayjobs.com/trgcareers/job/Brisas-Del-Sol/Maintenance-Technician---Brisas-del-Sol_JR1063"
   },
   {
-   "employer": "ZRS Management",
-   "title": "Leasing Consultant \u2013 Multi- Site",
-   "location": "2 Locations",
-   "url": "https://zrsmanagement.wd5.myworkdayjobs.com/ZRS_Careers/job/Tamarac-FL-33321/Leasing-Consultant---Multi--Site_R-108868"
-  },
-  {
-   "employer": "ZRS Management",
-   "title": "Maintenance Technician \u2013 Luxury High-Rise, Floating",
-   "location": "2 Locations",
-   "url": "https://zrsmanagement.wd5.myworkdayjobs.com/ZRS_Careers/job/St-Petersburg-FL/Maintenance-Technician-Luxury-High-Rise--Floater-_R-108755"
-  },
-  {
-   "employer": "WASH Multifamily Laundry",
-   "title": "Service Technician",
-   "location": "Canada - Toronto",
-   "url": "https://wash.wd5.myworkdayjobs.com/wash/job/Canada---Toronto/Service-Technician_R-2026-400"
-  },
-  {
-   "employer": "WASH Multifamily Laundry",
-   "title": "Production Technician",
-   "location": "Canada - Toronto",
-   "url": "https://wash.wd5.myworkdayjobs.com/wash/job/Canada---Toronto/Production-Technician_R-2026-258"
-  },
-  {
-   "employer": "WASH Multifamily Laundry",
-   "title": "Service Technician - Kitchener/Waterloo",
-   "location": "Canada - Toronto",
-   "url": "https://wash.wd5.myworkdayjobs.com/wash/job/Canada---Toronto/Service-Technician---Kitchener-Waterloo_R-2026-347"
-  },
-  {
-   "employer": "WASH Multifamily Laundry",
-   "title": "Le Technicien de Service",
-   "location": "Canada - Montreal",
-   "url": "https://wash.wd5.myworkdayjobs.com/wash/job/Canada---Montreal/Le-Technicien-de-Service--Quebec-City_R-2026-138"
-  },
-  {
-   "employer": "WASH Multifamily Laundry",
-   "title": "Service Technician",
-   "location": "Canada - Toronto",
-   "url": "https://wash.wd5.myworkdayjobs.com/wash/job/Canada---Toronto/Service-Technician_R-2024-260"
-  },
-  {
    "employer": "SmartRent",
    "title": "Access Control Manager",
    "location": "United States",
@@ -2913,24 +2885,6 @@
    "title": "Maintenance Technician II - Preferred in Denton, Aubrey, Corinth, Krum, or Pounder Area",
    "location": "Tarrant County",
    "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Tarrant-County/Maintenance-Technician--Preferred-in-Denton-area_R4972-1"
-  },
-  {
-   "employer": "Tricon Residential",
-   "title": "Master Technician - HVAC",
-   "location": "2 Locations",
-   "url": "https://tricon.wd3.myworkdayjobs.com/tricon/job/St-Petersburg-FL/Maintenance-Technician-IV---HVAC_JR103995"
-  },
-  {
-   "employer": "Tricon Residential",
-   "title": "Master Technician - Plumbing",
-   "location": "2 Locations",
-   "url": "https://tricon.wd3.myworkdayjobs.com/tricon/job/Orlando-FL/Maintenance-Technician-IV---Plumbing_JR103996"
-  },
-  {
-   "employer": "Main Street Renewal (Amherst)",
-   "title": "Senior Claims Consultant",
-   "location": "2 Locations",
-   "url": "https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers/job/Austin-TX-East-Side/Senior-Claims-Consultant_R10759"
   },
   {
    "employer": "Trane Technologies",
@@ -3015,12 +2969,6 @@
    "title": "Captain- Marine",
    "location": "Christiansted",
    "url": "https://jobs.republicservices.com/us/en/job/R-188817"
-  },
-  {
-   "employer": "Waste Management",
-   "title": "Healthcare Technical Sales Manager (Remote U.S.)",
-   "location": "United States",
-   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357318"
   },
   {
    "employer": "Waste Management",
