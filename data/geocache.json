@@ -119,6 +119,48 @@
    "state": "TN"
   }
  ],
+ "625 n hill street": [
+  {
+   "city": "Los Angeles",
+   "name": "Castelar Apartments",
+   "state": "CA"
+  },
+  {
+   "city": "Los Angeles",
+   "name": "Castelar Apartments",
+   "state": "CA"
+  },
+  {
+   "city": "Siloam Springs",
+   "name": "",
+   "state": "AR"
+  },
+  {
+   "city": "Batesville",
+   "name": "",
+   "state": "AR"
+  },
+  {
+   "city": "Greeneville",
+   "name": "",
+   "state": "TN"
+  },
+  {
+   "city": "Salem",
+   "name": "",
+   "state": "SD"
+  },
+  {
+   "city": "Caldwell",
+   "name": "",
+   "state": "TX"
+  },
+  {
+   "city": "Marfa",
+   "name": "",
+   "state": "TX"
+  }
+ ],
  "700 egret landing place": [
   {
    "city": "Union Park",
