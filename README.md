@@ -22,6 +22,8 @@ searchable, Entryway-branded page for job seekers in every state.
 - City and Job type are multiple-select. Job types: Leasing, Property Management, Grounds, Porter, Maintenance, Sr. Maintenance, Other (worked out from the job title).
 - **Which jobs**: Apartment community jobs only, or also vendor & related jobs. Set each company's `industry` column in `employers.csv` to `apartment` or `similar`.
   For `similar` companies the scraper leaves out office and professional jobs (accounting, IT, HR, engineering, nursing, kitchen and so on; see `NOT_FOR_BOARD` in `scrape.py`).
+- **For Spanish speakers**: jobs whose title says Spanish or bilingual, plus jobs whose posting text does, for the hiring systems that
+  send the text with the job list (Greenhouse, Lever, iCIMS Jibe, and Workday postings the scraper opens). Other systems only send the title.
 - Entryway Partner tag on jobs from the companies in `partners.json` (*benefits subject to availability).
 
 ## How jobs get a city

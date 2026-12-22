@@ -81,8 +81,32 @@ def categorize(title):
     return "other"
 
 
-def job(title, url, city, state, posted=None, pay=None, extra=""):
-    """Raw job. Where it is gets worked out later by places.Placer."""
+# Posting text that asks for or welcomes Spanish, for the page's "For Spanish speakers" filter.
+# (The page checks job titles itself.) "Bilingual" alone counts unless another language is named near it.
+_GAP = r"(?:\W+\w+){0,%d}?\W+"
+SPANISH = re.compile(
+    r"\bspanish[\s-]*speak|\bspeak\w*" + _GAP % 5 + r"spanish\b"
+    r"|\bspanish" + _GAP % 6 + r"(?:preferred|required|plus|helpful|desired|must|encouraged|beneficial|advantage|asset|fluen\w*|proficien\w*|skills?)\b"
+    r"|\b(?:fluen\w*|proficien\w*|knowledge|ability|read|write|communicate|conversational)" + _GAP % 8 + r"spanish\b"
+    r"|\benglish\s*(?:and|&|/|or|and/or)\s*spanish\b(?!\W+(?:pdf|poster|version))", re.I)
+BILINGUAL = re.compile(r"\bbi[\s-]?lingual\b", re.I)
+OTHER_LANGUAGE = re.compile(r"russian|ukrainian|portuguese|french|mandarin|cantonese|chinese|korean|vietnamese|arabic|haitian|creole|polish", re.I)
+
+
+def mentions_spanish(text):
+    text = re.sub(r"[\u2010-\u2015]", "-", text or "")
+    if SPANISH.search(text):
+        return True
+    for m in BILINGUAL.finditer(text):
+        near = text[max(0, m.start() - 80):m.end() + 80]
+        if re.search("spanish", near, re.I) or not OTHER_LANGUAGE.search(near):
+            return True
+    return False
+
+
+def job(title, url, city, state, posted=None, pay=None, extra="", text=""):
+    """Raw job. Where it is gets worked out later by places.Placer.
+    text: the posting's own words, when the hiring system sends them along with the list."""
     return {
         "title": (title or "").strip(),
         "url": url,
@@ -91,6 +115,7 @@ def job(title, url, city, state, posted=None, pay=None, extra=""):
         "_extra": extra or "",
         "posted_at": (posted or "")[:10] or None,
         "pay_range": pay,
+        "spanish": 1 if mentions_spanish(text) else None,
     }
 
 
@@ -140,7 +165,9 @@ def greenhouse(url):
         offices = " ; ".join(f"{o.get('name','')} {o.get('location') or ''}" for o in j.get("offices") or [])
         # updated_at changes whenever a posting is edited, so only trust first_published
         yield job(j["title"], j["absolute_url"], loc if not st else city, st.strip(), j.get("first_published"),
-                  extra=offices + " " + strip_html(j.get("content")))
+                  extra=offices + " " + strip_html(j.get("content")),
+                  # Greenhouse sends the posting as escaped HTML, so unescape it before removing the tags
+                  text=strip_html(strip_html(j.get("content"), 40000), 40000))
 
 
 def posted_on(s):
@@ -237,7 +264,8 @@ def workday(url, details=True, passes=("carolinas", "usa")):
                 for l in locs:
                     m = re.match(r"(?:[A-Z]{2}\s*-\s*)?([^,]+),\s*([A-Z]{2})\b", l)
                     got = (m.group(1), m.group(2)) if m else us_loc(l) or (l, "")
-                    yield job(j["title"], link, got[0], got[1], posted, extra=text if len(locs) == 1 else "")
+                    yield job(j["title"], link, got[0], got[1], posted, extra=text if len(locs) == 1 else "",
+                              text=strip_html(info.get("jobDescription"), 40000))
             offset += 20
             total = total or d.get("total", 0)  # Workday only reports the total on page 1
             if not posts or offset >= total or offset > 2000:
@@ -522,7 +550,8 @@ def jibe(url):
                 link = f"{base}/jobs/{j.get('slug') or j.get('req_id')}"
                 for loc in [j] + list(j.get("additional_locations") or []):
                     yield job(j.get("title"), link, loc.get("city") or loc.get("location_name"),
-                              loc.get("state"), j.get("posted_date"), extra=loc.get("postal_code") or "")
+                              loc.get("state"), j.get("posted_date"), extra=loc.get("postal_code") or "",
+                              text=strip_html(j.get("description"), 40000))
             if len(jobs_) < 100:
                 break
             page += 1
@@ -701,9 +730,11 @@ def lever(url):
     for j in call("GET", f"https://api.lever.co/v0/postings/{acct}", params={"mode": "json"}).json():
         cats = j.get("categories") or {}
         posted = datetime.fromtimestamp(j["createdAt"] / 1000, timezone.utc).date().isoformat() if j.get("createdAt") else None
+        words = " ".join([j.get("descriptionPlain") or "", j.get("additionalPlain") or ""]
+                         + [strip_html(l.get("content"), 40000) for l in j.get("lists") or []])
         for loc in cats.get("allLocations") or [cats.get("location") or ""]:
             got = us_loc(loc) or (loc, "")
-            yield job(j.get("text"), j.get("hostedUrl"), got[0], got[1], posted)
+            yield job(j.get("text"), j.get("hostedUrl"), got[0], got[1], posted, text=words)
 
 
 def phenom(url):
@@ -1029,7 +1060,7 @@ def in_market(j, m):
 
 
 KEEP = ("title", "url", "posted_at", "pay_range", "employer", "state", "city", "county", "property",
-        "industry", "first_seen")
+        "industry", "first_seen", "spanish")
 
 
 def write(unique, tracking_since, report, placer, states_since=None):
@@ -1203,6 +1234,7 @@ def reprocess():
                   j.get("state", ""), j.get("posted_at"), j.get("pay_range"))
         if finish(raw, e, old, placer, {j.get("state") or "NC"}):
             raw["first_seen"] = j.get("first_seen", raw["first_seen"])
+            raw["spanish"] = j.get("spanish")
             jobs.append(raw)
     write(jobs, tracking_since, json.loads((ROOT / "data" / "report.json").read_text()).get("employers", []),
           placer, states_since)

@@ -327,6 +327,7 @@
       <label class="chip partner"><input type="checkbox" id="partnerOnly"><span data-t="partnerOnly"></span></label>
       <label class="chip"><input type="checkbox" id="entryOnly"><span data-t="entryOnly"></span></label>
       <label class="chip"><input type="checkbox" id="payOnly"><span data-t="payOnly"></span></label>
+      <label class="chip"><input type="checkbox" id="spanishOnly"><span data-t="spanishOnly"></span></label>
       <label class="chip"><input type="checkbox" id="newOnly"><span data-t="newOnly"></span></label>
     </div>
     <details class="more">
@@ -389,7 +390,7 @@ const T = {
     infoBtn: "What are vendor & related jobs?",
     industryInfo: `<b>Vendor &amp; related jobs</b> are with companies in industries close to apartments: heating and air, plumbing, pest control, landscaping, cleaning and facilities, valet trash and waste, laundry, self storage, single-family rental homes, hotels and senior living, plus flooring, restoration, painting, supply, furniture rental and staffing companies. We only show the hands-on, customer-facing and site jobs from these companies, not their office jobs.<br><br>These jobs <b>don't come with Entryway's housing benefits</b>, like rent discounts or help getting approved for a lease. They're a good fit if you can stay where you live now and mainly need a job.`,
     sortLabel: "Sort", newest: "Newest first", payFirst: "Jobs with pay first", az: "Job title A–Z",
-    partnerOnly: "Entryway Partners only", entryOnly: "Good first job", payOnly: "Shows pay", newOnly: "New this week",
+    partnerOnly: "Entryway Partners only", entryOnly: "Good first job", payOnly: "Shows pay", newOnly: "New this week", spanishOnly: "For Spanish speakers", spanishTag: "Spanish / bilingual",
     moreFilters: "More filters", companyLabel: "Company", anyCompany: "Any company",
     jobsCount: n => `<b>${n.toLocaleString()}</b> ${n === 1 ? "job" : "jobs"} open`,
     partnerTag: "Entryway Partner*", partnerNote: "*Entryway Partner housing benefits are not guaranteed and are always subject to availability.",
@@ -467,7 +468,7 @@ const T = {
     infoBtn: "¿Qué son los empleos con proveedores?",
     industryInfo: `<b>Los empleos con proveedores y relacionados</b> son con empresas de industrias cercanas a los apartamentos: calefacción y aire acondicionado, plomería, control de plagas, jardinería, limpieza y mantenimiento de edificios, recolección de basura, lavanderías, almacenamiento (self storage), casas de alquiler, hoteles y residencias para personas mayores, además de pisos, restauración, pintura, suministros, alquiler de muebles y agencias de empleo. Solo mostramos los empleos prácticos, de atención al cliente y en sitio de estas empresas, no los de oficina.<br><br>Estos empleos <b>no incluyen los beneficios de vivienda de Entryway</b>, como descuentos en la renta o ayuda para que aprueben un contrato de alquiler. Son una buena opción si puedes quedarte donde vives ahora y lo que más necesitas es un empleo.`,
     sortLabel: "Ordenar", newest: "Más recientes primero", payFirst: "Con salario primero", az: "Puesto A–Z",
-    partnerOnly: "Solo socios de Entryway", entryOnly: "Buen primer empleo", payOnly: "Muestra salario", newOnly: "Nuevos esta semana",
+    partnerOnly: "Solo socios de Entryway", entryOnly: "Buen primer empleo", payOnly: "Muestra salario", newOnly: "Nuevos esta semana", spanishOnly: "Para hispanohablantes", spanishTag: "Español / bilingüe",
     moreFilters: "Más filtros", companyLabel: "Empresa", anyCompany: "Cualquier empresa",
     jobsCount: n => `<b>${n.toLocaleString("es")}</b> ${n === 1 ? "empleo disponible" : "empleos disponibles"}`,
     partnerTag: "Socio de Entryway*", partnerNote: "*Los beneficios de vivienda de los socios de Entryway no están garantizados y siempre están sujetos a disponibilidad.",
@@ -606,6 +607,12 @@ const ENTRY = /porter|groundskeep|grounds keeper|housekeep|custodi|janitor|clean
 const NOT_ENTRY = /manager|supervisor|director|lead|senior|\bsr\b|\bii\b|\biii\b|regional|chief|specialist ii/i;
 const isEntry = j => ENTRY.test(j.title) && !NOT_ENTRY.test(j.title);
 
+// Jobs that ask for or welcome Spanish: the title says so, or the scraper saw it in the posting (j.spanish).
+// "Bilingual" alone counts, unless the title names a different language and not Spanish.
+const SPANISH = /spanish|espa[nñ]ol/i, BILINGUAL = /\bbi[\s\-\u2010-\u2015]?lingual\b/i;
+const OTHER_LANG = /russian|ukrainian|portuguese|french|mandarin|cantonese|chinese|korean|vietnamese|arabic|haitian|creole|polish/i;
+const isSpanish = j => !!j.spanish || SPANISH.test(j.title) || (BILINGUAL.test(j.title) && !OTHER_LANG.test(j.title));
+
 function postedDate(j) {
   if (j.posted_at) return j.posted_at;
   const since = (META.state_tracking_since || {})[j.state] || META.tracking_since;
@@ -678,6 +685,7 @@ function passes(j, skip) {
   if ($("partnerOnly").checked && !j._partner) return false;
   if ($("entryOnly").checked && !isEntry(j)) return false;
   if ($("payOnly").checked && !j.pay_range) return false;
+  if ($("spanishOnly").checked && !isSpanish(j)) return false;
   if ($("newOnly").checked && !isNew(j)) return false;
   return true;
 }
@@ -749,6 +757,7 @@ function card(j) {
     j._partner && `<span class="tag partner" title="${esc(t("partnerNote"))}">${t("partnerTag")}</span>`,
     isNew(j) && `<span class="tag new">${t("newTag")}</span>`,
     isEntry(j) && `<span class="tag entry">${t("entryTag")}</span>`,
+    isSpanish(j) && `<span class="tag entry">${t("spanishTag")}</span>`,
     j.pay_range && `<span class="tag pay">${esc(j.pay_range)}</span>`,
     `<span class="tag">${esc(t("types")[j._type])}</span>`,
     (j.industry || "apartment") !== "apartment" && `<span class="tag similar">${t("similarTag")}</span>`,
@@ -849,9 +858,9 @@ $("copyTable").onclick = async () => {
 function downloadCSV() {
   const areaName = j => j.state !== "NC" ? "" : j.city === "Charlotte" ? "Charlotte (Greater Charlotte)" : (j._area ? T.en.areas[j._area] : "");
   const head = ["Job title", "Company", "Entryway partner", "Job type", "Property", "City", "State", "Area",
-                "Pay", "Posted", "Good first job", "Industry", "Link"];
+                "Pay", "Posted", "Good first job", "Spanish / bilingual", "Industry", "Link"];
   const rows = filtered().map(j => [j.title, j.employer, j._partner ? "Yes" : "", T.en.types[j._type], j.property || "",
-    j.city || "", j.state || "", areaName(j), j.pay_range || "", postedDate(j) || "", isEntry(j) ? "Yes" : "",
+    j.city || "", j.state || "", areaName(j), j.pay_range || "", postedDate(j) || "", isEntry(j) ? "Yes" : "", isSpanish(j) ? "Yes" : "",
     (j.industry || "apartment") === "apartment" ? "Apartment community" : "Vendor / related (no housing benefit)", j.url]);
   const cell = v => /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
   const csv = "\ufeff" + [head, ...rows].map(r => r.map(cell).join(",")).join("\r\n");
@@ -865,7 +874,7 @@ function downloadCSV() {
 function clearFilters() {
   $("q").value = ""; $("employer").value = "";
   MS.cityMs.sel.clear(); MS.typeMs.sel.clear();
-  ["partnerOnly", "entryOnly", "payOnly", "newOnly"].forEach(id => $(id).checked = false);
+  ["partnerOnly", "entryOnly", "payOnly", "spanishOnly", "newOnly"].forEach(id => $(id).checked = false);
   update();
 }
 
@@ -947,7 +956,7 @@ $("area").addEventListener("change", () => { // keep only picked cities that are
   const keep = new Set(JOBS.filter(j => inArea(j, $("area").value)).map(cityVal));
   [...MS.cityMs.sel].forEach(c => keep.has(c) || MS.cityMs.sel.delete(c));
 });
-["area", "industry", "employer", "sort", "partnerOnly", "entryOnly", "payOnly", "newOnly"].forEach(id => $(id).addEventListener("change", update));
+["area", "industry", "employer", "sort", "partnerOnly", "entryOnly", "payOnly", "spanishOnly", "newOnly"].forEach(id => $(id).addEventListener("change", update));
 $("market").addEventListener("change", () => goMarket($("market").value));
 $("q").addEventListener("input", () => { shown = PAGE; render(); });
 $("showmore").onclick = () => { shown += PAGE; render(); };
