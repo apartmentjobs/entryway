@@ -19,10 +19,10 @@
   {
    "employer": "Arlington Properties",
    "status": "ok",
-   "jobs": 81,
-   "all_jobs_seen": 86,
+   "jobs": 78,
+   "all_jobs_seen": 83,
    "nc_jobs": 2,
-   "seconds": 7
+   "seconds": 10
   },
   {
    "employer": "Asset Living",
@@ -30,7 +30,7 @@
    "jobs": 0,
    "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 124
+   "seconds": 125
   },
   {
    "employer": "Avanath",
@@ -43,10 +43,10 @@
   {
    "employer": "Avenue5 Residential",
    "status": "ok",
-   "jobs": 286,
-   "all_jobs_seen": 286,
+   "jobs": 288,
+   "all_jobs_seen": 288,
    "nc_jobs": 9,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Bainbridge",
@@ -59,34 +59,34 @@
   {
    "employer": "Banner Property Management",
    "status": "ok",
-   "jobs": 6,
-   "all_jobs_seen": 6,
+   "jobs": 5,
+   "all_jobs_seen": 5,
    "nc_jobs": 1,
    "seconds": 0
   },
   {
    "employer": "Bell Partners",
    "status": "ok",
-   "jobs": 18,
-   "all_jobs_seen": 20,
-   "nc_jobs": 1,
-   "seconds": 245
+   "jobs": 0,
+   "all_jobs_seen": 0,
+   "nc_jobs": 0,
+   "seconds": 466
   },
   {
    "employer": "BGSF",
    "status": "ok",
-   "jobs": 235,
-   "all_jobs_seen": 245,
+   "jobs": 231,
+   "all_jobs_seen": 242,
    "nc_jobs": 10,
    "seconds": 4
   },
   {
    "employer": "BH Management",
    "status": "ok",
-   "jobs": 46,
-   "all_jobs_seen": 49,
-   "nc_jobs": 8,
-   "seconds": 626
+   "jobs": 22,
+   "all_jobs_seen": 24,
+   "nc_jobs": 1,
+   "seconds": 485
   },
   {
    "employer": "Birge & Held",
@@ -107,42 +107,42 @@
   {
    "employer": "Bozzuto",
    "status": "ok",
-   "jobs": 137,
-   "all_jobs_seen": 137,
+   "jobs": 146,
+   "all_jobs_seen": 146,
    "nc_jobs": 9,
    "seconds": 0
   },
   {
    "employer": "Bridge Property Management",
    "status": "ok",
-   "jobs": 120,
-   "all_jobs_seen": 120,
+   "jobs": 121,
+   "all_jobs_seen": 121,
    "nc_jobs": 15,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Bryten Real Estate Partners",
    "status": "ok",
-   "jobs": 92,
-   "all_jobs_seen": 92,
+   "jobs": 95,
+   "all_jobs_seen": 95,
    "nc_jobs": 1,
-   "seconds": 7
+   "seconds": 9
   },
   {
    "employer": "Camden",
    "status": "ok",
-   "jobs": 58,
-   "all_jobs_seen": 58,
+   "jobs": 57,
+   "all_jobs_seen": 57,
    "nc_jobs": 8,
    "seconds": 1
   },
   {
    "employer": "Cardinal Group",
    "status": "ok",
-   "jobs": 272,
-   "all_jobs_seen": 272,
+   "jobs": 266,
+   "all_jobs_seen": 266,
    "nc_jobs": 10,
-   "seconds": 3
+   "seconds": 1
   },
   {
    "employer": "Carter Haston",
@@ -155,48 +155,48 @@
   {
    "employer": "Chadwell Supply",
    "status": "ok",
-   "jobs": 58,
-   "all_jobs_seen": 59,
+   "jobs": 55,
+   "all_jobs_seen": 56,
    "nc_jobs": 7,
    "seconds": 0
   },
   {
    "employer": "Coastal Ridge Real Estate",
    "status": "ok",
-   "jobs": 102,
-   "all_jobs_seen": 102,
+   "jobs": 97,
+   "all_jobs_seen": 97,
    "nc_jobs": 2,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Community Housing Partners",
    "status": "ok",
-   "jobs": 8,
-   "all_jobs_seen": 8,
+   "jobs": 9,
+   "all_jobs_seen": 9,
    "nc_jobs": 0,
-   "seconds": 4
+   "seconds": 5
   },
   {
    "employer": "Comstock",
    "status": "ok",
-   "jobs": 65,
-   "all_jobs_seen": 68,
-   "nc_jobs": 20,
-   "seconds": 0
+   "jobs": 54,
+   "all_jobs_seen": 57,
+   "nc_jobs": 10,
+   "seconds": 1
   },
   {
    "employer": "Continental Properties",
    "status": "ok",
-   "jobs": 41,
-   "all_jobs_seen": 41,
+   "jobs": 42,
+   "all_jobs_seen": 42,
    "nc_jobs": 0,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Continental Realty Corporation",
    "status": "ok",
-   "jobs": 9,
-   "all_jobs_seen": 10,
+   "jobs": 7,
+   "all_jobs_seen": 8,
    "nc_jobs": 0,
    "seconds": 0
   },
@@ -211,10 +211,10 @@
   {
    "employer": "Cortland Partners",
    "status": "ok",
-   "jobs": 82,
-   "all_jobs_seen": 82,
+   "jobs": 81,
+   "all_jobs_seen": 81,
    "nc_jobs": 6,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Crescent Communities",
@@ -235,10 +235,10 @@
   {
    "employer": "CWS Apartments",
    "status": "ok",
-   "jobs": 46,
-   "all_jobs_seen": 46,
-   "nc_jobs": 3,
-   "seconds": 234
+   "jobs": 40,
+   "all_jobs_seen": 40,
+   "nc_jobs": 2,
+   "seconds": 338
   },
   {
    "employer": "Dasmin REsidential",
@@ -251,8 +251,8 @@
   {
    "employer": "Dominium",
    "status": "ok",
-   "jobs": 162,
-   "all_jobs_seen": 163,
+   "jobs": 163,
+   "all_jobs_seen": 164,
    "nc_jobs": 2,
    "seconds": 1
   },
@@ -275,8 +275,8 @@
   {
    "employer": "Elmington",
    "status": "ok",
-   "jobs": 30,
-   "all_jobs_seen": 32,
+   "jobs": 31,
+   "all_jobs_seen": 34,
    "nc_jobs": 3,
    "seconds": 0
   },
@@ -291,16 +291,16 @@
   {
    "employer": "Equity Residential",
    "status": "ok",
-   "jobs": 75,
-   "all_jobs_seen": 75,
-   "nc_jobs": 25,
-   "seconds": 46
+   "jobs": 20,
+   "all_jobs_seen": 20,
+   "nc_jobs": 1,
+   "seconds": 290
   },
   {
    "employer": "Fogelman Properties",
    "status": "ok",
-   "jobs": 50,
-   "all_jobs_seen": 50,
+   "jobs": 52,
+   "all_jobs_seen": 52,
    "nc_jobs": 0,
    "seconds": 3
   },
@@ -315,10 +315,10 @@
   {
    "employer": "Gables Residential",
    "status": "ok",
-   "jobs": 54,
-   "all_jobs_seen": 56,
-   "nc_jobs": 5,
-   "seconds": 205
+   "jobs": 0,
+   "all_jobs_seen": 0,
+   "nc_jobs": 0,
+   "seconds": 286
   },
   {
    "employer": "Gallery Residential",
@@ -339,16 +339,16 @@
   {
    "employer": "Greystar Real Estate Partners",
    "status": "ok",
-   "jobs": 1272,
-   "all_jobs_seen": 1475,
-   "nc_jobs": 79,
-   "seconds": 21
+   "jobs": 1258,
+   "all_jobs_seen": 1454,
+   "nc_jobs": 76,
+   "seconds": 22
   },
   {
    "employer": "Griffis Residential",
    "status": "ok",
-   "jobs": 15,
-   "all_jobs_seen": 15,
+   "jobs": 14,
+   "all_jobs_seen": 14,
    "nc_jobs": 0,
    "seconds": 0
   },
@@ -371,9 +371,9 @@
   {
    "employer": "Hawthorne Residential Partners",
    "status": "ok",
-   "jobs": 65,
-   "all_jobs_seen": 71,
-   "nc_jobs": 33,
+   "jobs": 68,
+   "all_jobs_seen": 73,
+   "nc_jobs": 34,
    "seconds": 0
   },
   {
@@ -390,7 +390,7 @@
    "jobs": 184,
    "all_jobs_seen": 0,
    "nc_jobs": 29,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "IMT Residential",
@@ -414,7 +414,7 @@
    "jobs": 0,
    "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 392
+   "seconds": 241
   },
   {
    "employer": "Kettler",
@@ -427,16 +427,16 @@
   {
    "employer": "Lifestyle Communities",
    "status": "ok",
-   "jobs": 88,
-   "all_jobs_seen": 93,
-   "nc_jobs": 6,
-   "seconds": 16
+   "jobs": 0,
+   "all_jobs_seen": 0,
+   "nc_jobs": 0,
+   "seconds": 467
   },
   {
    "employer": "Lion Real Estate Group",
    "status": "ok",
-   "jobs": 14,
-   "all_jobs_seen": 14,
+   "jobs": 15,
+   "all_jobs_seen": 15,
    "nc_jobs": 0,
    "seconds": 0
   },
@@ -454,13 +454,13 @@
    "jobs": 0,
    "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 20
+   "seconds": 466
   },
   {
    "employer": "MAXX Properties",
    "status": "ok",
-   "jobs": 8,
-   "all_jobs_seen": 8,
+   "jobs": 9,
+   "all_jobs_seen": 9,
    "nc_jobs": 0,
    "seconds": 0
   },
@@ -507,8 +507,8 @@
   {
    "employer": "Morgan Properties",
    "status": "ok",
-   "jobs": 141,
-   "all_jobs_seen": 141,
+   "jobs": 142,
+   "all_jobs_seen": 142,
    "nc_jobs": 12,
    "seconds": 7
   },
@@ -523,16 +523,16 @@
   {
    "employer": "NRP Group",
    "status": "ok",
-   "jobs": 14,
-   "all_jobs_seen": 16,
-   "nc_jobs": 12,
-   "seconds": 19
+   "jobs": 0,
+   "all_jobs_seen": 0,
+   "nc_jobs": 0,
+   "seconds": 466
   },
   {
    "employer": "Olympus Property Group",
    "status": "ok",
-   "jobs": 54,
-   "all_jobs_seen": 54,
+   "jobs": 50,
+   "all_jobs_seen": 50,
    "nc_jobs": 4,
    "seconds": 0
   },
@@ -555,10 +555,10 @@
   {
    "employer": "Pegasus Residential",
    "status": "ok",
-   "jobs": 101,
-   "all_jobs_seen": 101,
-   "nc_jobs": 26,
-   "seconds": 1
+   "jobs": 109,
+   "all_jobs_seen": 109,
+   "nc_jobs": 24,
+   "seconds": 0
   },
   {
    "employer": "PRG Real Estate",
@@ -587,10 +587,10 @@
   {
    "employer": "RangeWater Real Estate",
    "status": "ok",
-   "jobs": 30,
-   "all_jobs_seen": 30,
-   "nc_jobs": 23,
-   "seconds": 157
+   "jobs": 0,
+   "all_jobs_seen": 0,
+   "nc_jobs": 0,
+   "seconds": 466
   },
   {
    "employer": "Rasa Floors",
@@ -603,8 +603,8 @@
   {
    "employer": "Riverstone Communities LLC",
    "status": "ok",
-   "jobs": 29,
-   "all_jobs_seen": 32,
+   "jobs": 28,
+   "all_jobs_seen": 31,
    "nc_jobs": 2,
    "seconds": 1
   },
@@ -627,9 +627,9 @@
   {
    "employer": "RR Living",
    "status": "ok",
-   "jobs": 40,
-   "all_jobs_seen": 40,
-   "nc_jobs": 5,
+   "jobs": 39,
+   "all_jobs_seen": 39,
+   "nc_jobs": 4,
    "seconds": 5
   },
   {
@@ -643,10 +643,10 @@
   {
    "employer": "Sherwin-Williams",
    "status": "ok",
-   "jobs": 2727,
-   "all_jobs_seen": 3044,
+   "jobs": 2722,
+   "all_jobs_seen": 3042,
    "nc_jobs": 113,
-   "seconds": 42
+   "seconds": 43
   },
   {
    "employer": "Simpson Housing (Simpson Property Group)",
@@ -670,7 +670,7 @@
    "jobs": 23,
    "all_jobs_seen": 23,
    "nc_jobs": 3,
-   "seconds": 0
+   "seconds": 2
   },
   {
    "employer": "The Michaels Organization",
@@ -683,8 +683,8 @@
   {
    "employer": "TRG Management Company",
    "status": "ok",
-   "jobs": 45,
-   "all_jobs_seen": 72,
+   "jobs": 48,
+   "all_jobs_seen": 75,
    "nc_jobs": 3,
    "seconds": 12
   },
@@ -702,7 +702,7 @@
    "jobs": 9,
    "all_jobs_seen": 9,
    "nc_jobs": 7,
-   "seconds": 0
+   "seconds": 2
   },
   {
    "employer": "Trinity Property Consultants",
@@ -739,26 +739,26 @@
   {
    "employer": "Weidner Apartment Homes",
    "status": "ok",
-   "jobs": 88,
-   "all_jobs_seen": 88,
+   "jobs": 86,
+   "all_jobs_seen": 86,
    "nc_jobs": 3,
-   "seconds": 6
+   "seconds": 7
   },
   {
    "employer": "Weinstein Properties",
    "status": "ok",
-   "jobs": 31,
-   "all_jobs_seen": 31,
-   "nc_jobs": 9,
+   "jobs": 33,
+   "all_jobs_seen": 33,
+   "nc_jobs": 10,
    "seconds": 0
   },
   {
    "employer": "West Shore Home",
    "status": "ok",
-   "jobs": 354,
-   "all_jobs_seen": 385,
+   "jobs": 352,
+   "all_jobs_seen": 384,
    "nc_jobs": 27,
-   "seconds": 15
+   "seconds": 14
   },
   {
    "employer": "Willow Bridge",
@@ -771,26 +771,26 @@
   {
    "employer": "WinnResidential",
    "status": "ok",
-   "jobs": 289,
-   "all_jobs_seen": 289,
+   "jobs": 287,
+   "all_jobs_seen": 287,
    "nc_jobs": 8,
    "seconds": 13
   },
   {
    "employer": "Woda Cooper",
    "status": "ok",
-   "jobs": 80,
-   "all_jobs_seen": 80,
+   "jobs": 78,
+   "all_jobs_seen": 78,
    "nc_jobs": 3,
    "seconds": 6
   },
   {
    "employer": "ZRS Management",
-   "status": "ok",
-   "jobs": 105,
-   "all_jobs_seen": 105,
+   "status": "error: 429 Client Error: Too Many Requests for url: https://zrsmanagement.wd5.myworkdayjobs.com/wday/cxs/zrsmanagement/ZRS_Careers/jobs (kept 104 jobs from last time)",
+   "jobs": 104,
+   "all_jobs_seen": 0,
    "nc_jobs": 3,
-   "seconds": 366
+   "seconds": 151
   },
   {
    "employer": "CSC ServiceWorks",
@@ -806,7 +806,7 @@
    "jobs": 0,
    "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 77
+   "seconds": 256
   },
   {
    "employer": "SmartRent",
@@ -827,26 +827,26 @@
   {
    "employer": "Lessen",
    "status": "ok",
-   "jobs": 83,
-   "all_jobs_seen": 90,
+   "jobs": 82,
+   "all_jobs_seen": 89,
    "nc_jobs": 4,
-   "seconds": 0
+   "seconds": 3
   },
   {
    "employer": "Associa",
    "status": "ok",
-   "jobs": 340,
-   "all_jobs_seen": 407,
+   "jobs": 341,
+   "all_jobs_seen": 408,
    "nc_jobs": 9,
-   "seconds": 6
+   "seconds": 5
   },
   {
    "employer": "Invitation Homes",
    "status": "ok",
-   "jobs": 43,
-   "all_jobs_seen": 48,
+   "jobs": 45,
+   "all_jobs_seen": 54,
    "nc_jobs": 5,
-   "seconds": 8
+   "seconds": 9
   },
   {
    "employer": "Tricon Residential",
@@ -854,15 +854,15 @@
    "jobs": 0,
    "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 472
+   "seconds": 470
   },
   {
    "employer": "Main Street Renewal (Amherst)",
    "status": "ok",
-   "jobs": 19,
-   "all_jobs_seen": 22,
-   "nc_jobs": 4,
-   "seconds": 35
+   "jobs": 0,
+   "all_jobs_seen": 0,
+   "nc_jobs": 0,
+   "seconds": 466
   },
   {
    "employer": "Rollins (Orkin)",
@@ -875,16 +875,16 @@
   {
    "employer": "Arrow Exterminators",
    "status": "ok",
-   "jobs": 74,
-   "all_jobs_seen": 74,
-   "nc_jobs": 0,
-   "seconds": 1
+   "jobs": 76,
+   "all_jobs_seen": 76,
+   "nc_jobs": 1,
+   "seconds": 6
   },
   {
    "employer": "Ecolab",
    "status": "ok",
-   "jobs": 401,
-   "all_jobs_seen": 505,
+   "jobs": 397,
+   "all_jobs_seen": 499,
    "nc_jobs": 19,
    "seconds": 4
   },
@@ -899,8 +899,8 @@
   {
    "employer": "Trane Technologies",
    "status": "ok",
-   "jobs": 1257,
-   "all_jobs_seen": 1451,
+   "jobs": 1252,
+   "all_jobs_seen": 1446,
    "nc_jobs": 46,
    "seconds": 9
   },
@@ -923,26 +923,26 @@
   {
    "employer": "TruGreen",
    "status": "ok",
-   "jobs": 611,
-   "all_jobs_seen": 622,
-   "nc_jobs": 26,
-   "seconds": 75
+   "jobs": 369,
+   "all_jobs_seen": 377,
+   "nc_jobs": 18,
+   "seconds": 45
   },
   {
    "employer": "Kellermeyer Bergensons Services (KBS)",
    "status": "ok",
-   "jobs": 1092,
-   "all_jobs_seen": 1097,
-   "nc_jobs": 22,
-   "seconds": 136
+   "jobs": 329,
+   "all_jobs_seen": 330,
+   "nc_jobs": 10,
+   "seconds": 40
   },
   {
    "employer": "Pritchard Industries",
    "status": "ok",
-   "jobs": 386,
-   "all_jobs_seen": 395,
+   "jobs": 382,
+   "all_jobs_seen": 391,
    "nc_jobs": 6,
-   "seconds": 1
+   "seconds": 2
   },
   {
    "employer": "Able Services (ABM)",
@@ -950,7 +950,7 @@
    "jobs": 62,
    "all_jobs_seen": 71,
    "nc_jobs": 0,
-   "seconds": 5
+   "seconds": 1
   },
   {
    "employer": "EMCOR Group",
@@ -963,34 +963,34 @@
   {
    "employer": "Republic Services",
    "status": "ok",
-   "jobs": 1438,
+   "jobs": 1434,
    "all_jobs_seen": 1534,
-   "nc_jobs": 54,
+   "nc_jobs": 55,
    "seconds": 17
   },
   {
    "employer": "Waste Management",
    "status": "ok",
-   "jobs": 1183,
-   "all_jobs_seen": 1234,
+   "jobs": 1184,
+   "all_jobs_seen": 1237,
    "nc_jobs": 46,
-   "seconds": 11
+   "seconds": 12
   },
   {
    "employer": "Waste Connections",
    "status": "ok",
-   "jobs": 614,
-   "all_jobs_seen": 640,
+   "jobs": 608,
+   "all_jobs_seen": 635,
    "nc_jobs": 6,
-   "seconds": 8
+   "seconds": 7
   },
   {
    "employer": "Sunbelt Rentals",
    "status": "ok",
-   "jobs": 783,
-   "all_jobs_seen": 803,
-   "nc_jobs": 49,
-   "seconds": 124
+   "jobs": 7,
+   "all_jobs_seen": 8,
+   "nc_jobs": 1,
+   "seconds": 2
   },
   {
    "employer": "CubeSmart",
@@ -1003,25 +1003,25 @@
   {
    "employer": "Hilton",
    "status": "ok",
-   "jobs": 703,
-   "all_jobs_seen": 1181,
+   "jobs": 722,
+   "all_jobs_seen": 1212,
    "nc_jobs": 1,
-   "seconds": 14
+   "seconds": 15
   },
   {
    "employer": "Marriott",
    "status": "ok",
-   "jobs": 852,
-   "all_jobs_seen": 1341,
-   "nc_jobs": 13,
-   "seconds": 19
+   "jobs": 1011,
+   "all_jobs_seen": 1587,
+   "nc_jobs": 21,
+   "seconds": 24
   },
   {
    "employer": "Brookdale Senior Living",
    "status": "ok",
-   "jobs": 865,
-   "all_jobs_seen": 2126,
-   "nc_jobs": 91,
+   "jobs": 867,
+   "all_jobs_seen": 2139,
+   "nc_jobs": 92,
    "seconds": 23
   },
   {
@@ -1059,33 +1059,33 @@
   {
    "employer": "Public Storage",
    "status": "ok",
-   "jobs": 464,
-   "all_jobs_seen": 492,
+   "jobs": 466,
+   "all_jobs_seen": 494,
    "nc_jobs": 10,
    "seconds": 5
   },
   {
    "employer": "Securitas",
    "status": "ok",
-   "jobs": 2077,
-   "all_jobs_seen": 2195,
+   "jobs": 2073,
+   "all_jobs_seen": 2190,
    "nc_jobs": 50,
    "seconds": 16
   },
   {
    "employer": "Lowe's",
    "status": "ok",
-   "jobs": 3616,
-   "all_jobs_seen": 3744,
-   "nc_jobs": 255,
-   "seconds": 44
+   "jobs": 3610,
+   "all_jobs_seen": 3733,
+   "nc_jobs": 260,
+   "seconds": 43
   },
   {
    "employer": "Sonida Senior Living",
    "status": "ok",
-   "jobs": 296,
-   "all_jobs_seen": 527,
-   "nc_jobs": 2,
+   "jobs": 291,
+   "all_jobs_seen": 521,
+   "nc_jobs": 1,
    "seconds": 2
   },
   {
@@ -1110,7 +1110,7 @@
    "jobs": 2,
    "all_jobs_seen": 36,
    "nc_jobs": 0,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "(added by hand in manual_jobs.csv)",
@@ -1118,15 +1118,7 @@
    "jobs": 0
   }
  ],
- "placed_by_guess": [
-  {
-   "employer": "Equity Residential",
-   "title": "RV Positions Carolina Shores",
-   "location": "Carolina Shores RV",
-   "placed_in": "Carolina Shores",
-   "how": "city name inside location"
-  }
- ],
+ "placed_by_guess": [],
  "no_state_not_placed": [
   {
    "employer": "Arlington Properties",
@@ -1195,34 +1187,16 @@
    "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5247456007"
   },
   {
-   "employer": "Bell Partners",
-   "title": "HR Operations Specialist",
-   "location": "3 Locations",
-   "url": "https://bellpartnersinc.wd5.myworkdayjobs.com/Careers/job/Raleigh-NC/HR-Operations-Specialist_R17147"
-  },
-  {
-   "employer": "Bell Partners",
-   "title": "Leasing Consultant",
-   "location": "Corte Madera",
-   "url": "https://bellpartnersinc.wd5.myworkdayjobs.com/Careers/job/Corte-Madera/Leasing-Consultant_R17143"
-  },
-  {
-   "employer": "BH Management",
-   "title": "Service Manager - BTR",
-   "location": "2 Locations",
-   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Moncks-Corner-SC/Service-Manager---BTR_JR117369"
-  },
-  {
    "employer": "BH Management",
    "title": "Underwriter - Multifamily Housing",
-   "location": "5 Locations",
+   "location": "New York",
    "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Des-Moines-Iowa---BH/Underwriter---Multifamily-Housing_JR117290"
   },
   {
    "employer": "BH Management",
-   "title": "Service Manager - BTR",
-   "location": "Gilberts. IL",
-   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Gilberts-IL/Service-Manager_JR117682"
+   "title": "Underwriter - Multifamily Housing",
+   "location": "Atlanta Executive Office",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Des-Moines-Iowa---BH/Underwriter---Multifamily-Housing_JR117290"
   },
   {
    "employer": "Comstock",
@@ -1267,16 +1241,10 @@
    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09a31ed69019a54e9bbda09e5&id=8a7883a8a184746e01a18ea4fead00c9&source=&lang=en"
   },
   {
-   "employer": "Gables Residential",
-   "title": "Leasing Professional",
-   "location": "2 Locations",
-   "url": "https://gables.wd5.myworkdayjobs.com/Gables_Careers/job/Westbrooke-Place----Washington-DC/Sales-Professional_2026-12006"
-  },
-  {
-   "employer": "Gables Residential",
-   "title": "Vice President Revenue Management",
-   "location": "2 Locations",
-   "url": "https://gables.wd5.myworkdayjobs.com/Gables_Careers/job/Dallas-Corporate---Dallas-TX/Vice-President-Revenue-Management_2026-11987"
+   "employer": "Elmington",
+   "title": "Leasing Consultant",
+   "location": "Nashville",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09a31ed69019a54e9bbda09e5&id=8a78839fa2397dff01a29eaf8a4e6a6a&source=&lang=en"
   },
   {
    "employer": "Greystar Real Estate Partners",
@@ -2000,24 +1968,6 @@
   },
   {
    "employer": "Greystar Real Estate Partners",
-   "title": "Director of Corporate Compliance, Data Privacy & Cybersecurity",
-   "location": "Remote Texas",
-   "url": "https://jobs.greystar.com/job/texas/director-of-corporate-compliance-data-privacy-and-cybersecurity/35302/103186025280"
-  },
-  {
-   "employer": "Greystar Real Estate Partners",
-   "title": "Director of Corporate Compliance, Data Privacy & Cybersecurity",
-   "location": "Remote Georgia",
-   "url": "https://jobs.greystar.com/job/texas/director-of-corporate-compliance-data-privacy-and-cybersecurity/35302/103186025280"
-  },
-  {
-   "employer": "Greystar Real Estate Partners",
-   "title": "Director of Corporate Compliance, Data Privacy & Cybersecurity",
-   "location": "Remote South Carolina",
-   "url": "https://jobs.greystar.com/job/texas/director-of-corporate-compliance-data-privacy-and-cybersecurity/35302/103186025280"
-  },
-  {
-   "employer": "Greystar Real Estate Partners",
    "title": "Facilities Manager",
    "location": "Manchester Corporate Office - Newcastle",
    "url": "https://jobs.greystar.com/job/newcastle-upon-tyne/facilities-manager/35302/103166435904"
@@ -2111,24 +2061,6 @@
    "title": "Senior Manager, Risk & Compliance",
    "location": "London Corporate Office - London",
    "url": "https://jobs.greystar.com/job/london/senior-manager-risk-and-compliance/35302/102727421760"
-  },
-  {
-   "employer": "Greystar Real Estate Partners",
-   "title": "Mobilisation Programs Manager",
-   "location": "London Corporate Office - Manchester",
-   "url": "https://jobs.greystar.com/job/greater-manchester/mobilisation-programs-manager/35302/102641825184"
-  },
-  {
-   "employer": "Greystar Real Estate Partners",
-   "title": "Leasing Associate",
-   "location": "Cassiobury - Watford",
-   "url": "https://jobs.greystar.com/job/watford/leasing-associate/35302/102634872496"
-  },
-  {
-   "employer": "Greystar Real Estate Partners",
-   "title": "Senior Director - AI Enablement",
-   "location": "Remote United States",
-   "url": "https://jobs.greystar.com/job/united-states/senior-director-ai-enablement/35302/102617083600"
   },
   {
    "employer": "Greystar Real Estate Partners",
@@ -2255,12 +2187,6 @@
    "title": "Facilities Manager",
    "location": "The Marches - Woking",
    "url": "https://jobs.greystar.com/job/woking/facilities-manager/35302/100931488320"
-  },
-  {
-   "employer": "Greystar Real Estate Partners",
-   "title": "Maintenance Technician",
-   "location": "Dockside - Edinburgh",
-   "url": "https://jobs.greystar.com/job/edinburgh/maintenance-technician/35302/101745164928"
   },
   {
    "employer": "Greystar Real Estate Partners",
@@ -2506,12 +2432,6 @@
    "employer": "Hawthorne Residential Partners",
    "title": "Maintenance Supervisor",
    "location": "Wildwood FL",
-   "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4561966009"
-  },
-  {
-   "employer": "Hawthorne Residential Partners",
-   "title": "Maintenance Supervisor",
-   "location": "Wildwood FL",
    "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4561964009"
   },
   {
@@ -2537,48 +2457,6 @@
    "title": "Regional Manager",
    "location": "Atlanta GA",
    "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4556506009"
-  },
-  {
-   "employer": "Lifestyle Communities",
-   "title": "Architectural Project Manager",
-   "location": "3 Locations",
-   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/Nashville-TN/Architectural-Project-Manager_R-100898"
-  },
-  {
-   "employer": "Lifestyle Communities",
-   "title": "Barista",
-   "location": "2 Locations",
-   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/Nashville-TN/Barista_R-101026"
-  },
-  {
-   "employer": "Lifestyle Communities",
-   "title": "Lead Barista",
-   "location": "LC Germantown",
-   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/LC-Germantown/Lead-Barista_R-101060-1"
-  },
-  {
-   "employer": "Lifestyle Communities",
-   "title": "Accounting Controller, Construction",
-   "location": "2 Locations",
-   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/Columbus-OH/Accounting-Controller--Construction_R-101045"
-  },
-  {
-   "employer": "Lifestyle Communities",
-   "title": "Maintenance Technician Intern",
-   "location": "LC Nashville Office",
-   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/LC-Nashville-Office/Maintenance-Technician-Intern_R-100554"
-  },
-  {
-   "employer": "NRP Group",
-   "title": "Construction Intern | Summer 2027",
-   "location": "10 Locations",
-   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Cleveland-OH/Construction-Intern---Summer-2027_R3750"
-  },
-  {
-   "employer": "NRP Group",
-   "title": "Senior Vice President of Housing Authority and Public Initiatives",
-   "location": "7 Locations",
-   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Cleveland-OH/Senior-Vice-President-of-Strategic-Partnerships---Public-Initiatives_R3986"
   },
   {
    "employer": "RADCO",
@@ -2876,15 +2754,15 @@
   },
   {
    "employer": "Invitation Homes",
+   "title": "Leasing Experience Assistant",
+   "location": "2 Locations",
+   "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Dallas-Texas/Leasing-Experience-Assistant_R6164"
+  },
+  {
+   "employer": "Invitation Homes",
    "title": "Maintenance Technician II - Preferred in Denton, Aubrey, Corinth, Krum, or Pounder Area",
    "location": "Tarrant County",
    "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Tarrant-County/Maintenance-Technician--Preferred-in-Denton-area_R4972-1"
-  },
-  {
-   "employer": "Main Street Renewal (Amherst)",
-   "title": "Senior Claims Consultant",
-   "location": "2 Locations",
-   "url": "https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers/job/Austin-TX-East-Side/Senior-Claims-Consultant_R10759"
   },
   {
    "employer": "Trane Technologies",
@@ -2912,15 +2790,15 @@
   },
   {
    "employer": "Trane Technologies",
-   "title": "Materials, Inventory & Flow Leader",
-   "location": "Arecibo",
-   "url": "https://careers.tranetechnologies.com/global/en/job/JR-21248"
-  },
-  {
-   "employer": "Trane Technologies",
    "title": "Sales Operations Leader, Energy Optimization",
    "location": "Montreal",
    "url": "https://careers.tranetechnologies.com/global/en/job/JR-20470"
+  },
+  {
+   "employer": "Trane Technologies",
+   "title": "Materials, Inventory & Flow Leader",
+   "location": "Arecibo",
+   "url": "https://careers.tranetechnologies.com/global/en/job/JR-21248"
   },
   {
    "employer": "Trane Technologies",
@@ -2936,21 +2814,9 @@
   },
   {
    "employer": "Trane Technologies",
-   "title": "HVAC Service Technician",
-   "location": "San Juan",
-   "url": "https://careers.tranetechnologies.com/global/en/job/JR-2618"
-  },
-  {
-   "employer": "Trane Technologies",
    "title": "Moonshiner III - Puesto Regular",
    "location": "Arecibo",
    "url": "https://careers.tranetechnologies.com/global/en/job/JR-21110"
-  },
-  {
-   "employer": "Trane Technologies",
-   "title": "Apprentice Technician",
-   "location": "San Juan",
-   "url": "https://careers.tranetechnologies.com/global/en/job/JR-19011"
   },
   {
    "employer": "Pritchard Industries",
@@ -2969,6 +2835,12 @@
    "title": "Captain- Marine",
    "location": "Christiansted",
    "url": "https://jobs.republicservices.com/us/en/job/R-188817"
+  },
+  {
+   "employer": "Waste Management",
+   "title": "Manager, Sales Enablement - SBS",
+   "location": "United States",
+   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357009"
   },
   {
    "employer": "Waste Management",
@@ -3023,6 +2895,12 @@
    "title": "Traveling Heavy Equipment Technician $5000 Sign On Bonus",
    "location": "United States",
    "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356524"
+  },
+  {
+   "employer": "Hilton",
+   "title": "Laundry Attendant - Embassy Suites by Hilton Dorado del Mar Beach Resort",
+   "location": "Dorado",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/231577"
   },
   {
    "employer": "Hilton",
@@ -3140,9 +3018,21 @@
   },
   {
    "employer": "Marriott",
+   "title": "Administrative Assistant II",
+   "location": "United States",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163723"
+  },
+  {
+   "employer": "Marriott",
    "title": "Southwind Barista",
    "location": "Saint Thomas",
    "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26164798"
+  },
+  {
+   "employer": "Marriott",
+   "title": "RC Club Bell Person",
+   "location": "Saint Thomas",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26165993"
   },
   {
    "employer": "Marriott",
@@ -3308,12 +3198,6 @@
   },
   {
    "employer": "Brookdale Senior Living",
-   "title": "Maintenance Technician",
-   "location": "United States",
-   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25034909"
-  },
-  {
-   "employer": "Brookdale Senior Living",
    "title": "Medication Technician",
    "location": "United States",
    "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25034999"
@@ -3476,19 +3360,9 @@
    "url": "https://bridge-property-management.oasisrecruit.com/job/968278/floating-leasing-agent"
   },
   {
-   "employer": "Equity Residential",
-   "title": "Reservation Clerk",
-   "url": "https://equitylifestyleproperties.wd5.myworkdayjobs.com/ELS/job/Ocean-Isle-NC/Reservation-Clerk_R263485"
-  },
-  {
    "employer": "Greystar Real Estate Partners",
    "title": "Director, Global Risk Finance",
    "url": "https://jobs.greystar.com/job/charleston/director-global-risk-finance/35302/103271526272"
-  },
-  {
-   "employer": "Greystar Real Estate Partners",
-   "title": "Director of Corporate Compliance, Data Privacy & Cybersecurity",
-   "url": "https://jobs.greystar.com/job/texas/director-of-corporate-compliance-data-privacy-and-cybersecurity/35302/103186025280"
   },
   {
    "employer": "Greystar Real Estate Partners",
@@ -3509,11 +3383,6 @@
    "employer": "ARS Rescue Rooter",
    "title": "Outside Sales / HVAC Sales",
    "url": "https://careers-ars.icims.com/jobs/70956/outside-sales---hvac-sales/job"
-  },
-  {
-   "employer": "Sunbelt Rentals",
-   "title": "Power & HVAC Road Tech 1-2",
-   "url": "https://careers.sunbeltrentals.com/power-hvac-road-tech-1-2/job/P1-7609202-0"
   }
  ],
  "debug": {
@@ -3522,9 +3391,8 @@
    "https://p.conversion.ai/api/v1/code-changes?url=https%3A%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions",
    "https://p.conversion.ai/api/v1/bd?url=https%3A%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions",
    "https://asset-jobs-api.onrender.com/jobs",
-   "https://p.conversion.ai/api/v1/e/t",
-   "https://content.hotjar.io/?site_id=2986221&gzip=1",
    "https://api.paradox.ai/",
+   "https://p.conversion.ai/api/v1/e/t",
    "https://api.paradox.ai/api/v3/widget/xjcvxlvnuhdsprzwagcf/w/rules?widget_page_url=https:%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions",
    "https://api.paradox.ai/api/v3/widget/xjcvxlvnuhdsprzwagcf/w/init?widget_page_url=https:%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions&source=2&conversation_id=0&widget_apply_type=0&init_widget=1&catch_all_on=1&kb_on=1&ec_on=0&job_search_on=1&start_interaction_type=2&widget_target_id=159586&widget_label_external_data=%5B%7B%22label_id%22:141361,%22label_name%22:%22Page+URL%22,%22default_value%22:%22%22,%22token%22:%22%23widget-page-url%22,%22mapping_value%22:%22https:%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions%22%7D,%7B%22label_id%22:141362,%22label_name%22:%22Referring+URL%22,%22default_value%22:%22%22,%22token%22:%22%23widget-referring-url%22,%22mapping_value%22:%22%22%7D%5D"
   ],
