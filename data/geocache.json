@@ -1749,6 +1749,48 @@
    "state": "WI"
   }
  ],
+ "construction phoenix": [
+  {
+   "city": "Penn Township",
+   "name": "Phoenix Industry Construction",
+   "state": "PA"
+  },
+  {
+   "city": "Oakland",
+   "name": "The Phoenix",
+   "state": "CA"
+  },
+  {
+   "city": "Glendale",
+   "name": "QTS Phoenix 3",
+   "state": "AZ"
+  },
+  {
+   "city": "Anaheim",
+   "name": "South Phoenix Club Drive roadway widening",
+   "state": "CA"
+  },
+  {
+   "city": "Wittmann",
+   "name": "BNSF Logistics Park Phoenix",
+   "state": "AZ"
+  },
+  {
+   "city": "Phoenix",
+   "name": "Construction & Facilities Management Office",
+   "state": "AZ"
+  },
+  {
+   "city": "Phoenix",
+   "name": "Ganem Construction",
+   "state": "AZ"
+  },
+  {
+   "city": "Phoenix",
+   "name": "National Construction Rentals",
+   "state": "AZ"
+  }
+ ],
  "construction sales": [
   {
    "city": "Wayne",
