@@ -1,6 +1,7 @@
 {
  "1105 flats at north hills": "Raleigh",
  "1189 the chateau": "Carrboro",
+ "1701 north apartments": "Chapel Hill",
  "3311 woodhill ln": "Fayetteville",
  "567 cutchen ln": "Fayetteville",
  "605 west end": "Durham",
@@ -80,6 +81,7 @@
  "crest at brier creek": "Raleigh",
  "cypress pointe": "Wilmington",
  "duraleigh woods": "Raleigh",
+ "eagle landing": "Pinehurst",
  "eastwood rd": "Wilmington",
  "edge flats": "Winston-Salem",
  "egret landing": "Calabash",
@@ -108,6 +110,7 @@
  "hawthorne at friendly": "Greensboro",
  "hawthorne at new bern": "New Bern",
  "hawthorne at oak ridge": "Greensboro",
+ "hawthorne at southside": "Asheville",
  "hawthorne at the bend": "Hampstead",
  "hawthorne at the meadows": "Kernersville",
  "hawthorne at the pointe": "Wilmington",
@@ -186,6 +189,8 @@
  "the henley nc": "Apex",
  "the marling at town creek": "Leland",
  "the miles": "Raleigh",
+ "the ninetynine": "Raleigh",
+ "the one at fayetteville": "Fayetteville",
  "the parke at trinity": "Raleigh",
  "the penrose": "Charlotte",
  "the pointe apartments": "Burlington",
@@ -229,5 +234,6 @@
  "woodland crossing": "New Bern",
  "woodland park": "Greensboro",
  "woodlyn on the green": "Cary",
- "worthington": "Charlotte"
+ "worthington": "Charlotte",
+ "wynslow park": "Raleigh"
 }
