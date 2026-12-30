@@ -3328,6 +3328,23 @@
  "job locations us in": [],
  "job locations us md": [],
  "job locations us nm": [],
+ "john island": [
+  {
+   "city": "",
+   "name": "John Island",
+   "state": "AK"
+  },
+  {
+   "city": "Stonington",
+   "name": "John Island",
+   "state": "ME"
+  },
+  {
+   "city": "",
+   "name": "John Island",
+   "state": "AK"
+  }
+ ],
  "johns island": [
   {
    "city": "Johns Island",
@@ -6061,6 +6078,18 @@
  ],
  "the oria boynton beach": [],
  "the outlook at greystone apartment homes bh": [],
+ "the sanderling": [
+  {
+   "city": "Chesapeake",
+   "name": "The Sanderling",
+   "state": "VA"
+  },
+  {
+   "city": "State College",
+   "name": "The Sanderling",
+   "state": "PA"
+  }
+ ],
  "the scottie": [
   {
    "city": "Memphis",
@@ -6540,6 +6569,13 @@
    "city": "Baton Rouge",
    "name": "Coastal Restoration and Protection Authority",
    "state": "LA"
+  }
+ ],
+ "waterford creek": [
+  {
+   "city": "Charlotte",
+   "name": "Waterford Creek",
+   "state": "NC"
   }
  ],
  "watford": [
